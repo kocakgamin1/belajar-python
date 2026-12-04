@@ -21,5 +21,5 @@ rata_rata_input3 = float(input("masukan angka ketiga untuk rata-rata: "))
 rata_rata_hasil = rata_rata(rata_rata_input1, rata_rata_input2, rata_rata_input3)
 
 print(f"hasil konversi suhu: {c} celcius = {c_ke_f(c)} fahrenheit")
-print(f"hasil cek ganjil/genap: {ganjil_genap_input} adalah {ga_gn}")2
+print(f"hasil cek ganjil/genap: {ganjil_genap_input} adalah {ga_gn}")
 print(f"hasil rata-rata: {rata_rata_input1}, {rata_rata_input2}, {rata_rata_input3} = {rata_rata_hasil}")
